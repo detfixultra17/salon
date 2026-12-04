@@ -102,8 +102,8 @@ button {
 }
 
 .wordmark-logo {
-  width: 84px;
-  height: 84px;
+  width: 72px;
+  height: 72px;
   display: block;
   object-fit: contain;
   border-radius: 4px;
@@ -1545,8 +1545,8 @@ h2 > span {
   }
 
   .wordmark-logo {
-    width: 64px;
-    height: 64px;
+    width: 56px;
+    height: 56px;
   }
 
   .menu-toggle {
