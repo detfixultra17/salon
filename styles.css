@@ -29,7 +29,7 @@ body {
   isolation: isolate;
   margin: 0;
   color: var(--paper);
-  background: #0d2b27;
+  background: #0d2b27 url("sakgjklgs.jpeg") center / cover fixed no-repeat;
   font-family: var(--sans);
   -webkit-font-smoothing: antialiased;
 }
