@@ -29,19 +29,19 @@ body {
   isolation: isolate;
   margin: 0;
   color: var(--paper);
-  background: #0d2b27;
+  background: transparent;
   font-family: var(--sans);
   -webkit-font-smoothing: antialiased;
 }
 
 body::before {
   position: fixed;
-  inset: -4%;
-  z-index: -2;
+  inset: -6%;
+  z-index: -1;
   background: url("sakgjklgs.jpeg") center / cover no-repeat;
   content: "";
   pointer-events: none;
-  animation: marble-drift 28s ease-in-out infinite alternate;
+  animation: marble-drift 12s ease-in-out infinite alternate;
 }
 
 body::after {
@@ -49,22 +49,22 @@ body::after {
   inset: 0;
   z-index: -1;
   background:
-    radial-gradient(circle at 20% 30%, rgba(229, 199, 146, .20), transparent 24%),
-    radial-gradient(circle at 78% 72%, rgba(197, 147, 72, .16), transparent 22%);
+    radial-gradient(circle at 20% 30%, rgba(229, 199, 146, .34), transparent 20%),
+    radial-gradient(circle at 78% 72%, rgba(197, 147, 72, .28), transparent 20%);
   background-size: 130% 130%, 140% 140%;
   background-position: 0% 50%, 100% 50%;
   content: "";
   pointer-events: none;
   mix-blend-mode: screen;
-  animation: gold-light-drift 18s ease-in-out infinite alternate;
+  animation: gold-light-drift 8s ease-in-out infinite alternate;
 }
 
 @keyframes marble-drift {
   from {
-    transform: scale(1.02) translate3d(-1.2%, -.8%, 0);
+    transform: scale(1.06) translate3d(-3%, -2%, 0);
   }
   to {
-    transform: scale(1.08) translate3d(1.2%, .8%, 0);
+    transform: scale(1.16) translate3d(3%, 2%, 0);
   }
 }
 
