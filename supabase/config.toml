@@ -1,0 +1,8 @@
+[functions.available-slots]
+verify_jwt = false
+
+[functions.create-booking]
+verify_jwt = false
+
+[functions.booking-actions]
+verify_jwt = false

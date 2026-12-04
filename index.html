@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="sr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0d2b27">
+    <meta name="description" content="Guapa Beauty Concept — usluge, ponude i zakazivanje termina u Beogradu." data-i18n-content="metaDescription">
+    <title>Guapa Beauty Concept | Salon lepote u Beogradu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=3">
+    <script src="booking-config.js?v=3" defer></script>
+    <script src="script.js?v=3" defer></script>
+    <script src="booking-app.js?v=3" defer></script>
+  </head>
+  <body>
+    <div class="topline">
+      <span>GUAPA BEAUTY CONCEPT · BEOGRAD</span>
+      <a href="#zakazivanje" data-i18n="navBook">ZAKAŽI</a>
+    </div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#pocetna" aria-label="Guapa Beauty Concept — početna">
+        <img class="wordmark-logo" src="images/guapa-logo.jpg" alt="Guapa Beauty Concept">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle-label" data-i18n="menu">MENI</span>
+        <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Glavna navigacija" data-i18n-aria-label="mainNavigation">
+        <a href="#ponude" data-i18n="navOffers">PONUDE</a>
+        <a href="#cenovnik" data-i18n="navPrices">CENOVNIK</a>
+        <a href="#radovi" data-i18n="navWork">RADOVI</a>
+        <a href="#kontakt" data-i18n="navContact">KONTAKT</a>
+        <a class="nav-booking" href="#zakazivanje" data-i18n="navBook">ZAKAŽI</a>
+        <label class="language-switch" for="language-select">
+          <span class="visually-hidden" data-i18n="languageLabel">Jezik</span>
+          <select id="language-select" aria-label="Jezik" data-i18n-aria-label="languageLabel">
+            <option value="sr">SR</option>
+            <option value="en">EN</option>
+          </select>
+        </label>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="pocetna">
+        <div class="hero-image-wrap">
+          <img class="hero-image" src="images/guapa-salon-homepage.jpg" alt="Unutrašnjost salona Guapa Beauty Concept">
+        </div>
+        <div class="hero-copy">
+          <h1 data-i18n="heroTitle">Vreme za sebe.<br><span>Stil po meri.</span></h1>
+          <p class="hero-description" data-i18n="heroDescription">Kosa, nokti i beauty tretmani na jednom mestu.</p>
+          <a class="button button-lime" href="#zakazivanje" data-i18n="heroBook">ZAKAŽITE TERMIN</a>
+        </div>
+      </section>
+
+      <section class="offers section-wrap" id="ponude">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="offersEyebrow">01 / IZDVOJENO</p>
+            <h2 data-i18n="offersTitle">Ponude i <span>akcije.</span></h2>
+          </div>
+          <div class="offer-controls">
+            <button class="offer-arrow" id="offer-prev" type="button" aria-label="Prethodna ponuda" data-i18n-aria-label="previousOffer">←</button>
+            <span class="offer-counter" id="offer-counter" aria-live="polite">1 / 5</span>
+            <button class="offer-arrow" id="offer-next" type="button" aria-label="Sledeća ponuda" data-i18n-aria-label="nextOffer">→</button>
+          </div>
+        </div>
+        <div class="offer-card" id="offer-card" aria-live="polite" aria-atomic="true">
+          <div class="offer-card-image">
+            <img id="offer-image" src="images/guapa-hair.jpg" alt="" data-i18n-alt="offerImageAlt">
+            <span class="offer-badge" id="offer-badge"></span>
+          </div>
+          <div class="offer-card-content">
+            <span class="offer-category" id="offer-category"></span>
+            <h3 id="offer-name"></h3>
+            <div class="offer-card-meta">
+              <span id="offer-duration"></span>
+              <span class="offer-card-prices" id="offer-price"></span>
+            </div>
+            <a class="button button-dark" id="offer-book" href="#zakazivanje" data-i18n="offerBook">ZAKAŽI OVU USLUGU</a>
+          </div>
+        </div>
+        <div class="offer-dots" id="offer-dots" role="group" aria-label="Izaberite ponudu" data-i18n-aria-label="chooseOffer"></div>
+      </section>
+
+      <section class="full-catalog section-wrap" id="cenovnik">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="pricesEyebrow">02 / CENOVNIK</p>
+            <h2 data-i18n="pricesTitle">Usluge i <span>cene.</span></h2>
+          </div>
+        </div>
+        <div class="catalog-list" id="catalog-list" aria-live="polite">
+          <p data-i18n="loadingCatalog">Učitavanje kompletnog cenovnika…</p>
+        </div>
+      </section>
+
+      <section class="portfolio" id="radovi">
+        <div class="portfolio-head section-wrap">
+          <div>
+            <p class="eyebrow" data-i18n="workEyebrow">03 / RADOVI</p>
+            <h2 data-i18n="workTitle">Radovi <span>salona.</span></h2>
+          </div>
+          <a class="text-link" href="https://www.instagram.com/guapabeautyconcept/?hl=en" target="_blank" rel="noopener noreferrer" data-i18n="instagramLink">INSTAGRAM</a>
+        </div>
+        <div class="portfolio-grid" aria-label="Radovi salona" data-i18n-aria-label="salonWork">
+          <a class="portfolio-item portfolio-hair" href="https://www.instagram.com/guapabeautyconcept/reel/DfsKH5Igi6E/" target="_blank" rel="noopener noreferrer">
+            <img src="images/guapa-hair.jpg" alt="Frizerski rad iz salona Guapa" loading="lazy">
+            <span class="portfolio-caption"><span data-i18n="workHair">KOSA</span></span>
+          </a>
+          <a class="portfolio-item portfolio-nails" href="https://www.instagram.com/guapabeautyconcept/p/DgNATRHgPBr/" target="_blank" rel="noopener noreferrer">
+            <img src="images/guapa-nails.jpg" alt="Manikir iz salona Guapa" loading="lazy">
+            <span class="portfolio-caption"><span data-i18n="workNails">MANIKIR</span></span>
+          </a>
+          <a class="portfolio-item portfolio-lashes" href="https://www.instagram.com/guapabeautyconcept/reel/DgP_RqVgfv6/" target="_blank" rel="noopener noreferrer">
+            <img src="images/guapa-makeup.jpg" alt="Tretman obrva i trepavica iz salona Guapa" loading="lazy">
+            <span class="portfolio-caption"><span data-i18n="workLashes">TREPAVICE</span></span>
+          </a>
+          <a class="portfolio-item portfolio-nails-detail" href="https://www.instagram.com/guapabeautyconcept/p/Df2sJkHgWh2/" target="_blank" rel="noopener noreferrer">
+            <img src="images/guapa-nails-2.jpg" alt="Nude manikir iz salona Guapa" loading="lazy">
+            <span class="portfolio-caption"><span data-i18n="workNailArt">NAIL ART</span></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="booking section-wrap" id="zakazivanje">
+        <div class="booking-copy">
+          <p class="eyebrow" data-i18n="bookingEyebrow">04 / ZAKAZIVANJE</p>
+          <h2 data-i18n="bookingTitle">Zakažite svoj <span>termin.</span></h2>
+          <p data-i18n="bookingIntro">Izaberite uslugu, datum i slobodan sat.</p>
+        </div>
+        <div class="booking-panel">
+          <form class="booking-form" id="booking-form">
+            <ol class="booking-progress" aria-label="Koraci zakazivanja" data-i18n-aria-label="bookingSteps">
+              <li class="is-current" data-step-indicator="1" data-i18n="stepService">USLUGA</li>
+              <li data-step-indicator="2" data-i18n="stepTime">DATUM I VREME</li>
+              <li data-step-indicator="3" data-i18n="stepDetails">PODACI</li>
+            </ol>
+            <section class="booking-step is-active" data-step="1">
+              <h3 data-i18n="selectOffer">Izaberite uslugu ili ponudu</h3>
+              <label>
+                <span data-i18n="serviceLabel">Usluga</span>
+                <select id="booking-service" name="service">
+                  <option value="">Učitavanje cenovnika…</option>
+                </select>
+              </label>
+              <p class="booking-service-meta" id="booking-service-meta" aria-live="polite"></p>
+              <button class="button button-lime booking-next" type="button" data-next="2" data-i18n="continue">NASTAVI</button>
+            </section>
+            <section class="booking-step" data-step="2" hidden>
+              <h3 data-i18n="chooseDateTime">Odaberite datum i sat</h3>
+              <label>
+                <span data-i18n="dateLabel">Datum</span>
+                <input type="date" name="date" id="booking-date">
+              </label>
+              <div class="booking-time-picker">
+                <span class="booking-field-label" data-i18n="timeLabel">Slobodan sat</span>
+                <div class="booking-time-options" id="booking-time-options" role="group" aria-label="Slobodni termini" data-i18n-aria-label="availableTimes"></div>
+                <input type="hidden" name="time" id="booking-time">
+              </div>
+              <p class="booking-time-note" data-i18n="availabilityNote">Termini se prikazuju prema raspoloživosti salona.</p>
+              <div class="booking-step-actions">
+                <button class="button button-outline" type="button" data-back="1" data-i18n="back">NAZAD</button>
+                <button class="button button-lime booking-next" type="button" data-next="3" data-i18n="continue">NASTAVI</button>
+              </div>
+            </section>
+            <section class="booking-step" data-step="3" hidden>
+              <h3 data-i18n="yourDetails">Vaši podaci</h3>
+              <div class="booking-field-row">
+                <label><span data-i18n="nameLabel">Ime i prezime</span><input type="text" name="name" autocomplete="name" maxlength="100" required></label>
+                <label><span data-i18n="phoneLabel">Telefon</span><input type="tel" name="phone" autocomplete="tel" maxlength="30" required></label>
+              </div>
+              <label><span data-i18n="emailLabel">Email</span><input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+              <label><span data-i18n="noteLabel">Napomena (opciono)</span><textarea name="note" rows="3" maxlength="500"></textarea></label>
+              <label class="booking-consent">
+                <input type="checkbox" name="consent" required>
+                <span data-i18n="consent">Saglasna/saglasan sam da salon koristi ove podatke za odgovor na zahtev.</span>
+              </label>
+              <div class="booking-step-actions">
+                <button class="button button-outline" type="button" data-back="2" data-i18n="back">NAZAD</button>
+                <button class="button button-lime booking-submit" id="booking-submit" type="submit" data-i18n="sendRequest">POŠALJITE ZAHTEV</button>
+              </div>
+            </section>
+            <label class="booking-trap" aria-hidden="true">Website<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+            <p class="booking-status" id="booking-status" role="status" aria-live="polite"></p>
+          </form>
+          <div class="booking-call-alternative">
+            <span data-i18n="orCall">ILI POZOVITE SALON</span>
+          </div>
+          <a class="booking-call-button" href="tel:+381603363254" data-i18n="callForHelp">+381 60 336 32 54</a>
+        </div>
+      </section>
+
+      <section class="contact" id="kontakt">
+        <div class="contact-heading">
+          <h2 data-i18n="contactTitle">Posetite <span>nas.</span></h2>
+        </div>
+        <div class="contact-info">
+          <div class="contact-hours">
+            <span data-i18n="hours">RADNO VREME</span>
+            <p data-i18n="weekdayHours">Utorak – subota <strong>10–20h</strong></p>
+            <p data-i18n="sundayHours">Nedelja <strong>10–17h</strong></p>
+          </div>
+          <div class="contact-call">
+            <span data-i18n="contactPhoneLabel">TELEFON</span>
+            <a href="tel:+381603363254">+381 60 336 32 54</a>
+          </div>
+          <div class="contact-instagram">
+            <span data-i18n="contactInstagramLabel">PRATITE NAS</span>
+            <a href="https://www.instagram.com/guapabeautyconcept/?hl=en" target="_blank" rel="noopener noreferrer">@guapabeautyconcept</a>
+          </div>
+          <div class="contact-address">
+            <span data-i18n="contactAddressLabel">ADRESA</span>
+            <a href="https://maps.google.com/?q=Guapa+Beauty+Concept,+Mirka+Milojkovica+30,+Visnjicka+Banja,+Beograd" target="_blank" rel="noopener noreferrer" data-i18n="contactAddress">Mirka Milojkovića 30, 3. sprat, stan 12</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#pocetna">GUAPA <span>✳</span></a>
+      <span data-i18n="footerLocation">BEAUTY CONCEPT · BEOGRAD</span>
+      <span>© <span id="current-year"></span> GUAPA</span>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,813 @@
+{
+  "source": "Cenovnik salona, preuzet 2026-12-03",
+  "groups": [
+    {
+      "id": "top-tretmani",
+      "name": "Top Tretmani",
+      "services": [
+        {
+          "id": "feniranje-na-ravno-kosa-srednje-duzine-30",
+          "name": "Feniranje na ravno - kosa srednje dužine",
+          "duration_minutes": 30,
+          "price_rsd": 1000,
+          "featured": true
+        },
+        {
+          "id": "feniranje-na-talase-duga-kosa-45",
+          "name": "Feniranje na talase - duga kosa",
+          "duration_minutes": 45,
+          "price_rsd": 1400,
+          "featured": true
+        },
+        {
+          "id": "zensko-sisanje-botox-tretman-feniranje-na-ravno-sve-duzine-kose-90",
+          "name": "Žensko šišanje + BOTOX tretman + feniranje na ravno - sve dužine kose",
+          "duration_minutes": 90,
+          "price_rsd": 4500,
+          "old_price_rsd": 5000,
+          "featured": true
+        },
+        {
+          "id": "botox-tretman-feniranje-na-ravno-kosa-do-ramena-duga-kosa-60",
+          "name": "Botox tretman + feniranje na ravno - kosa do ramena/duga kosa",
+          "duration_minutes": 60,
+          "price_rsd": 3500,
+          "featured": true
+        },
+        {
+          "id": "farbanje-izrastka-preliv-cele-duzine-feniranje-na-ravno-srednja-duzina-kose-90",
+          "name": "Farbanje izrastka + preliv cele dužine + feniranje na ravno - srednja dužina kose",
+          "duration_minutes": 90,
+          "price_rsd": 5500,
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "izdvajamo",
+      "name": "Izdvajamo",
+      "services": [
+        {
+          "id": "decije-kikice-u-boji-30",
+          "name": "Dečije kikice - u boji",
+          "duration_minutes": 30,
+          "price_rsd": 2200,
+          "featured": true
+        },
+        {
+          "id": "korean-combo-lash-lift-brow-lift-laminacija-obrva-i-trepavica-sa-farbanjem-90",
+          "name": "Korean Combo- lash lift + brow lift -laminacija obrva i trepavica sa farbanjem",
+          "duration_minutes": 90,
+          "price_rsd": 5000,
+          "featured": true
+        },
+        {
+          "id": "l-oreal-professionel-absolut-molecular-tretman-feniranje-srednja-duzina-kose-60",
+          "name": "L'oreal Professionel Absolut Molecular tretman + feniranje srednja dužina kose",
+          "duration_minutes": 60,
+          "price_rsd": 4000,
+          "featured": true
+        },
+        {
+          "id": "musko-sisanje-fade-sredivanje-brade-pranje-kose-30",
+          "name": "Muško šišanje fade + sređivanje brade + pranje kose",
+          "duration_minutes": 30,
+          "price_rsd": 2000,
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "feniranje",
+      "name": "Feniranje",
+      "services": [
+        {
+          "id": "kaaral-k-respect-tretman-uz-feniranje-10",
+          "name": "Kaaral K-Respect tretman uz feniranje",
+          "duration_minutes": 10,
+          "price_rsd": 500
+        },
+        {
+          "id": "feniranje-na-ravno-ekstra-duga-kosa-30",
+          "name": "Feniranje na ravno - ekstra duga kosa",
+          "duration_minutes": 30,
+          "price_rsd": 1400
+        },
+        {
+          "id": "feniranje-na-ravno-duga-kosa-30",
+          "name": "Feniranje na ravno - duga kosa",
+          "duration_minutes": 30,
+          "price_rsd": 1200
+        },
+        {
+          "id": "feniranje-na-ravno-kratka-kosa-30",
+          "name": "Feniranje na ravno - kratka kosa",
+          "duration_minutes": 30,
+          "price_rsd": 800
+        },
+        {
+          "id": "blow-out-feniranje-ekstra-duga-kosa-45",
+          "name": "Blow out feniranje - ekstra duga kosa",
+          "duration_minutes": 45,
+          "price_rsd": 1500
+        },
+        {
+          "id": "blow-out-feniranje-duga-kosa-45",
+          "name": "Blow out feniranje - duga kosa",
+          "duration_minutes": 45,
+          "price_rsd": 1300
+        },
+        {
+          "id": "blow-out-feniranje-kosa-srednje-duzine-40",
+          "name": "Blow out feniranje - kosa srednje dužine",
+          "duration_minutes": 40,
+          "price_rsd": 1100
+        },
+        {
+          "id": "feniranje-na-talase-ekstra-duga-kosa-45",
+          "name": "Feniranje na talase - ekstra duga kosa",
+          "duration_minutes": 45,
+          "price_rsd": 1600
+        },
+        {
+          "id": "feniranje-na-talase-kosa-srednje-duzine-45",
+          "name": "Feniranje na talase - kosa srednje dužine",
+          "duration_minutes": 45,
+          "price_rsd": 1200
+        },
+        {
+          "id": "maska-za-kosu-dodatak-uz-uslugu-10",
+          "name": "Maska za kosu - dodatak uz uslugu",
+          "duration_minutes": 10,
+          "price_rsd": 250
+        }
+      ]
+    },
+    {
+      "id": "zensko-sisanje",
+      "name": "Žensko Šišanje",
+      "services": [
+        {
+          "id": "zensko-sisanje-feniranje-na-talase-duga-kosa-90",
+          "name": "Žensko šišanje + feniranje na talase - duga kosa",
+          "duration_minutes": 90,
+          "price_rsd": 3500
+        },
+        {
+          "id": "zensko-sisanje-feniranje-na-talase-ekstra-duga-kosa-90",
+          "name": "Žensko šišanje + feniranje na talase - ekstra duga kosa",
+          "duration_minutes": 90,
+          "price_rsd": 4000
+        },
+        {
+          "id": "zensko-sisanje-feniranje-na-talase-kosa-srednje-duzine-90",
+          "name": "Žensko šišanje + feniranje na talase - kosa srednje dužine",
+          "duration_minutes": 90,
+          "price_rsd": 3300
+        },
+        {
+          "id": "zensko-sisanje-feniranje-na-ravno-ekstra-duga-kosa-90",
+          "name": "Žensko šišanje + feniranje na ravno - ekstra duga kosa",
+          "duration_minutes": 90,
+          "price_rsd": 3500
+        },
+        {
+          "id": "zensko-sisanje-feniranje-na-ravno-duga-kosa-75",
+          "name": "Žensko šišanje + feniranje na ravno- duga kosa",
+          "duration_minutes": 75,
+          "price_rsd": 3000
+        },
+        {
+          "id": "zensko-sisanje-feniranje-na-ravno-kosa-srednje-duzine-60",
+          "name": "Žensko šišanje + feniranje na ravno - kosa srednje dužine",
+          "duration_minutes": 60,
+          "price_rsd": 2800
+        },
+        {
+          "id": "zensko-sisanje-feniranje-na-ravno-kratka-kosa-60",
+          "name": "Žensko šišanje + feniranje na ravno - kratka kosa",
+          "duration_minutes": 60,
+          "price_rsd": 2400
+        },
+        {
+          "id": "decije-sisanje-za-devojcice-do-10-godina-30",
+          "name": "Dečije šišanje - za devojčice do 10 godina",
+          "duration_minutes": 30,
+          "price_rsd": 1000
+        }
+      ]
+    },
+    {
+      "id": "nega-kose",
+      "name": "Nega Kose",
+      "services": [
+        {
+          "id": "loreal-professionnel-absolut-repair-molecular-feniranje-na-ravno-extra-duga-kosa-60",
+          "name": "L’Oréal Professionnel Absolut Repair Molecular + feniranje na ravno - extra duga kosa",
+          "duration_minutes": 60,
+          "price_rsd": 5000
+        },
+        {
+          "id": "loreal-professionnel-absolut-repair-molecular-tretman-feniranje-na-ravno-srednja-duzina-duga-kosa-60",
+          "name": "L’Oréal Professionnel Absolut Repair Molecular tretman + feniranje na ravno srednja dužina/duga kosa",
+          "duration_minutes": 60,
+          "price_rsd": 4500
+        },
+        {
+          "id": "botox-tretman-feniranje-na-ravno-ekstra-duga-60",
+          "name": "Botox tretman + feniranje na ravno - ekstra duga",
+          "duration_minutes": 60,
+          "price_rsd": 4000
+        },
+        {
+          "id": "botox-tretman-feniranje-na-ravno-kratka-kosa-60",
+          "name": "Botox tretman + feniranje na ravno - kratka kosa",
+          "duration_minutes": 60,
+          "price_rsd": 3000
+        }
+      ]
+    },
+    {
+      "id": "farbanje-cele-duzine",
+      "name": "Farbanje Cele Dužine",
+      "services": [
+        {
+          "id": "farbanje-cele-duzine-feniranje-ekstra-duga-kosa-90",
+          "name": "Farbanje cele dužine + feniranje - ekstra duga kosa",
+          "duration_minutes": 90,
+          "price_rsd": 6500
+        },
+        {
+          "id": "farbanje-cele-duzine-feniranje-duga-kosa-90",
+          "name": "Farbanje cele dužine + feniranje - duga kosa",
+          "duration_minutes": 90,
+          "price_rsd": 5500
+        },
+        {
+          "id": "farbanje-cele-duzine-feniranje-kosa-srednje-duzine-90",
+          "name": "Farbanje cele dužine + feniranje - kosa srednje dužine",
+          "duration_minutes": 90,
+          "price_rsd": 4500
+        },
+        {
+          "id": "farbanje-cele-duzine-feniranje-kratka-kosa-60",
+          "name": "Farbanje cele dužine + feniranje - kratka kosa",
+          "duration_minutes": 60,
+          "price_rsd": 4000
+        },
+        {
+          "id": "preliv-feniranje-ekstra-duga-kosa-90",
+          "name": "Preliv + feniranje -ekstra duga kosa",
+          "duration_minutes": 90,
+          "price_rsd": 4500
+        },
+        {
+          "id": "preliv-feniranje-duga-kosa-90",
+          "name": "Preliv + feniranje - duga kosa",
+          "duration_minutes": 90,
+          "price_rsd": 4000
+        },
+        {
+          "id": "preliv-feniranje-kosa-srednje-duzine-60",
+          "name": "Preliv + feniranje - kosa srednje dužine",
+          "duration_minutes": 60,
+          "price_rsd": 3500
+        },
+        {
+          "id": "preliv-feniranje-kratka-kosa-60",
+          "name": "Preliv + feniranje - kratka kosa",
+          "duration_minutes": 60,
+          "price_rsd": 3000
+        }
+      ]
+    },
+    {
+      "id": "farbanje-izrastka",
+      "name": "Farbanje Izrastka",
+      "services": [
+        {
+          "id": "farbanje-izrastka-feniranje-na-talase-duga-kosa-90",
+          "name": "Farbanje izrastka + feniranje na talase - duga kosa",
+          "duration_minutes": 90,
+          "price_rsd": 4000
+        },
+        {
+          "id": "farbanje-izrastka-feniranje-na-talase-ekstra-duga-kosa-90",
+          "name": "Farbanje izrastka + feniranje na talase - ekstra duga kosa",
+          "duration_minutes": 90,
+          "price_rsd": 4500
+        },
+        {
+          "id": "farbanje-izrastka-feniranje-na-talase-kosa-srednje-duzine-90",
+          "name": "Farbanje izrastka + feniranje na talase - kosa srednje dužine",
+          "duration_minutes": 90,
+          "price_rsd": 3500
+        },
+        {
+          "id": "farbanje-izrastka-preliv-cele-duzine-feniranje-na-ravno-duga-kosa-90",
+          "name": "Farbanje izrastka + preliv cele dužine + feniranje na ravno - duga kosa",
+          "duration_minutes": 90,
+          "price_rsd": 6000
+        },
+        {
+          "id": "farbanje-izrastka-preliv-cele-duzine-feniranje-na-ravno-ekstra-duga-kosa-120",
+          "name": "Farbanje izrastka + preliv cele dužine + feniranje na ravno - ekstra duga kosa",
+          "duration_minutes": 120,
+          "price_rsd": 6500
+        },
+        {
+          "id": "farbanje-izrastka-preliv-cele-duzine-feniranje-na-talase-duga-kosa-120",
+          "name": "Farbanje izrastka + preliv cele dužine + feniranje na talase - duga kosa",
+          "duration_minutes": 120,
+          "price_rsd": 6500
+        },
+        {
+          "id": "farbanje-izrastka-preliv-cele-duzine-feniranje-na-talase-ekstra-duga-kosa-120",
+          "name": "Farbanje izrastka + preliv cele dužine + feniranje na talase - ekstra duga kosa",
+          "duration_minutes": 120,
+          "price_rsd": 7000
+        },
+        {
+          "id": "farbanje-izrastka-preliv-cele-duzine-feniranje-na-talase-srednja-duzina-90",
+          "name": "Farbanje izrastka + preliv cele dužine + feniranje na talase - srednja dužina",
+          "duration_minutes": 90,
+          "price_rsd": 6000
+        },
+        {
+          "id": "farbanje-izrastka-feniranje-na-ravno-ekstra-duga-kosa-90",
+          "name": "Farbanje izrastka + feniranje na ravno - ekstra duga kosa",
+          "duration_minutes": 90,
+          "price_rsd": 4000
+        },
+        {
+          "id": "farbanje-izrastka-feniranje-na-ravno-kosa-do-ramena-duga-kosa-90",
+          "name": "Farbanje izrastka + feniranje na ravno - kosa do ramena / duga kosa",
+          "duration_minutes": 90,
+          "price_rsd": 3500
+        },
+        {
+          "id": "farbanje-izrastka-feniranje-na-ravno-kratka-kosa-90",
+          "name": "Farbanje izrastka + feniranje na ravno - kratka kosa",
+          "duration_minutes": 90,
+          "price_rsd": 3000
+        }
+      ]
+    },
+    {
+      "id": "svecane-frizure",
+      "name": "Svečane Frizure",
+      "services": [
+        {
+          "id": "holivudski-talasi-glam-wawes-sve-duzine-kose-60",
+          "name": "Holivudski talasi / glam wawes- sve dužine kose",
+          "duration_minutes": 60,
+          "price_rsd": 4000
+        },
+        {
+          "id": "svecana-frizura-iznajmljivanje-kose-na-klipse-braon-boja-45",
+          "name": "Svecana frizura + iznajmljivanje kose na klipse - braon boja",
+          "duration_minutes": 45,
+          "price_rsd": 5000
+        },
+        {
+          "id": "svecana-frizura-iznajmljivanje-kose-na-klipse-crna-boja-60",
+          "name": "Svečana frizura + iznajmljivanje kose na klipse - crna boja",
+          "duration_minutes": 60,
+          "price_rsd": 5000
+        },
+        {
+          "id": "svecana-frizura-iznajmljivanje-kose-na-klipse-plava-boja-60",
+          "name": "Svečana frizura + iznajmljivanje kose na klipse - plava boja",
+          "duration_minutes": 60,
+          "price_rsd": 5000
+        },
+        {
+          "id": "svecane-lokne-na-suvu-kosu-do-ramena-duga-30",
+          "name": "Svečane lokne na suvu kosu - do ramena / duga",
+          "duration_minutes": 30,
+          "price_rsd": 2000
+        },
+        {
+          "id": "visoki-rep-frizura-iznajmljivanje-repa-braon-boja-45",
+          "name": "Visoki rep frizura + iznajmljivanje repa - braon boja",
+          "duration_minutes": 45,
+          "price_rsd": 5000
+        },
+        {
+          "id": "visoki-rep-frizura-iznajmljivanje-repa-crna-boja-60",
+          "name": "Visoki rep frizura + iznajmljivanje repa - crna boja",
+          "duration_minutes": 60,
+          "price_rsd": 5000
+        },
+        {
+          "id": "visoki-rep-frizura-iznajmljivanje-repa-plava-boja-60",
+          "name": "Visoki rep frizura + iznajmljivanje repa - plava boja",
+          "duration_minutes": 60,
+          "price_rsd": 5000
+        },
+        {
+          "id": "svecana-frizura-punda-duga-kosa-60",
+          "name": "Svečana frizura - punđa duga kosa",
+          "duration_minutes": 60,
+          "price_rsd": 3500
+        },
+        {
+          "id": "svecana-frizura-punda-kosa-srednje-duzine-45",
+          "name": "Svečana frizura - punđa kosa srednje dužine",
+          "duration_minutes": 45,
+          "price_rsd": 3000
+        },
+        {
+          "id": "svecani-rep-od-vase-kose-30",
+          "name": "Svečani rep od Vaše kose",
+          "duration_minutes": 30,
+          "price_rsd": 3000
+        },
+        {
+          "id": "uvijanje-kose-presom-figarom-na-suvu-kosu-sve-duzine-30",
+          "name": "Uvijanje kose presom/figarom na suvu kosu - sve dužine",
+          "duration_minutes": 30,
+          "price_rsd": 1500
+        }
+      ]
+    },
+    {
+      "id": "balayage-pramenovi",
+      "name": "Balayage/Pramenovi",
+      "services": [
+        {
+          "id": "konsultacije-za-farbanje-pramenove-blansiranje-10",
+          "name": "Konsultacije za farbanje / pramenove / blanširanje",
+          "duration_minutes": 10,
+          "price_rsd": 0
+        },
+        {
+          "id": "povrsinski-pramenovi-preliv-feniranje-sve-duzine-kose-120",
+          "name": "Površinski pramenovi + preliv + feniranje - sve dužine kose",
+          "duration_minutes": 120,
+          "price_rsd": 7000
+        },
+        {
+          "id": "pramenovi-preliv-sisanje-feniranje-ekstra-duga-kosa-jako-gusta-kosa-240",
+          "name": "Pramenovi + preliv + šišanje + feniranje - ekstra duga kosa/jako gusta kosa",
+          "duration_minutes": 240,
+          "price_rsd": 14000
+        },
+        {
+          "id": "pramenovi-preliv-sisanje-feniranje-duga-kosa-240",
+          "name": "Pramenovi + preliv + šišanje + feniranje - duga kosa",
+          "duration_minutes": 240,
+          "price_rsd": 12000
+        },
+        {
+          "id": "pramenovi-preliv-sisanje-feniranje-kosa-srednje-duzine-240",
+          "name": "Pramenovi + preliv + šišanje + feniranje - kosa srednje dužine",
+          "duration_minutes": 240,
+          "price_rsd": 10000
+        },
+        {
+          "id": "balayage-preliv-feniranje-ekstra-duga-kosa-210",
+          "name": "Balayage + preliv + feniranje - ekstra duga kosa",
+          "duration_minutes": 210,
+          "price_rsd": 13500
+        },
+        {
+          "id": "balayage-preliv-feniranje-duga-kosa-180",
+          "name": "Balayage + preliv + feniranje - duga kosa",
+          "duration_minutes": 180,
+          "price_rsd": 11500
+        },
+        {
+          "id": "balayage-preliv-feniranje-kosa-srednje-duzine-140",
+          "name": "Balayage + preliv + feniranje - kosa srednje dužine",
+          "duration_minutes": 140,
+          "price_rsd": 9500
+        },
+        {
+          "id": "airtouch-pramenovi-ekstra-duga-kosa-210",
+          "name": "Airtouch pramenovi - ekstra duga kosa",
+          "duration_minutes": 210,
+          "price_rsd": 16000
+        },
+        {
+          "id": "airtouch-pramenovi-duga-kosa-180",
+          "name": "Airtouch pramenovi - duga kosa",
+          "duration_minutes": 180,
+          "price_rsd": 14500
+        },
+        {
+          "id": "airtouch-pramenovi-kosa-srednje-duzine-140",
+          "name": "Airtouch pramenovi - kosa srednje dužine",
+          "duration_minutes": 140,
+          "price_rsd": 13000
+        },
+        {
+          "id": "doplata-za-materijal-u-zavisnosti-od-gustine-duzine-15",
+          "name": "Doplata za materijal - u zavisnosti od gustine / dužine",
+          "duration_minutes": 15,
+          "price_rsd": 1500
+        }
+      ]
+    },
+    {
+      "id": "blajhanje-kose",
+      "name": "Blajhanje Kose",
+      "services": [
+        {
+          "id": "blajhanje-izrastka-feniranje-sve-duzine-kose-90",
+          "name": "Blajhanje izrastka + feniranje - sve dužine kose",
+          "duration_minutes": 90,
+          "price_rsd": 4500
+        },
+        {
+          "id": "blajhanje-cele-duzine-preliv-feniranje-ekstra-duga-kosa-160",
+          "name": "Blajhanje cele dužine + preliv + feniranje - ekstra duga kosa",
+          "duration_minutes": 160,
+          "price_rsd": 14000
+        },
+        {
+          "id": "blajhanje-cele-duzine-preliv-feniranje-duga-kosa-160",
+          "name": "Blajhanje cele dužine + preliv + feniranje - duga kosa",
+          "duration_minutes": 160,
+          "price_rsd": 12000
+        },
+        {
+          "id": "blajhanje-cele-duzine-preliv-feniranje-kosa-srednje-duzine-140",
+          "name": "Blajhanje cele dužine + preliv + feniranje - kosa srednje dužine",
+          "duration_minutes": 140,
+          "price_rsd": 10000
+        },
+        {
+          "id": "blajhanje-cele-duzine-preliv-feniranje-kratka-kosa-120",
+          "name": "Blajhanje cele dužine + preliv + feniranje - kratka kosa",
+          "duration_minutes": 120,
+          "price_rsd": 9000
+        }
+      ]
+    },
+    {
+      "id": "musko-sisanje",
+      "name": "Muško Šišanje",
+      "services": [
+        {
+          "id": "klasicno-musko-sisanje-pranje-kose-30",
+          "name": "Klasično muško šišanje + pranje kose",
+          "duration_minutes": 30,
+          "price_rsd": 1200
+        },
+        {
+          "id": "musko-sisanje-fade-pranje-kose-30",
+          "name": "Muško šišanje - fade + pranje kose",
+          "duration_minutes": 30,
+          "price_rsd": 1500
+        },
+        {
+          "id": "sredivanje-brade-15",
+          "name": "Sređivanje brade",
+          "duration_minutes": 15,
+          "price_rsd": 800
+        },
+        {
+          "id": "sredivanje-brade-dodatak-uz-uslugu-15",
+          "name": "Sređivanje brade - dodatak uz uslugu",
+          "duration_minutes": 15,
+          "price_rsd": 500
+        },
+        {
+          "id": "decije-sisanje-za-decake-do-10-godina-15",
+          "name": "Dečije šišanje - za dečake do 10 godina",
+          "duration_minutes": 15,
+          "price_rsd": 1000
+        }
+      ]
+    },
+    {
+      "id": "pedikir",
+      "name": "Pedikir",
+      "services": [
+        {
+          "id": "gel-lak-na-nogama-90",
+          "name": "Gel lak na nogama",
+          "duration_minutes": 90,
+          "price_rsd": 2800
+        },
+        {
+          "id": "muski-pedikir-sa-podo-diskovima-60",
+          "name": "Muški pedikir sa podo diskovima",
+          "duration_minutes": 60,
+          "price_rsd": 2900
+        },
+        {
+          "id": "profesionalni-pedikir-sa-podo-diskovima-gel-lak-90",
+          "name": "Profesionalni pedikir sa podo diskovima + gel lak",
+          "duration_minutes": 90,
+          "price_rsd": 3000
+        },
+        {
+          "id": "profesionalni-pedikir-sa-podo-diskovima-90",
+          "name": "Profesionalni pedikir sa podo diskovima",
+          "duration_minutes": 90,
+          "price_rsd": 2800
+        },
+        {
+          "id": "skidanje-materijala-45",
+          "name": "Skidanje materijala",
+          "duration_minutes": 45,
+          "price_rsd": 800
+        }
+      ]
+    },
+    {
+      "id": "manikir",
+      "name": "Manikir",
+      "services": [
+        {
+          "id": "aparatni-manikir-30",
+          "name": "Aparatni manikir",
+          "duration_minutes": 30,
+          "price_rsd": 1500
+        },
+        {
+          "id": "izlivanje-1-nokta-ruke-30",
+          "name": "Izlivanje 1 nokta - ruke",
+          "duration_minutes": 30,
+          "price_rsd": 200
+        },
+        {
+          "id": "ojacavanje-prirodnih-noktiju-gelom-120",
+          "name": "Ojačavanje prirodnih noktiju gelom",
+          "duration_minutes": 120,
+          "price_rsd": 2600
+        },
+        {
+          "id": "gel-lak-rubber-baza-ruke-90",
+          "name": "Gel lak / rubber baza - ruke",
+          "duration_minutes": 90,
+          "price_rsd": 2600
+        },
+        {
+          "id": "izlivanje-noktiju-s-duzina-180",
+          "name": "Izlivanje noktiju - S dužina",
+          "duration_minutes": 180,
+          "price_rsd": 3100
+        },
+        {
+          "id": "izlivanje-noktiju-m-duzina-180",
+          "name": "Izlivanje noktiju - M dužina",
+          "duration_minutes": 180,
+          "price_rsd": 3200
+        },
+        {
+          "id": "izlivanje-noktiju-l-duzina-180",
+          "name": "Izlivanje noktiju - L dužina",
+          "duration_minutes": 180,
+          "price_rsd": 3300
+        },
+        {
+          "id": "izlivanje-noktiju-xl-duzina-180",
+          "name": "Izlivanje noktiju - XL dužina",
+          "duration_minutes": 180,
+          "price_rsd": 3500
+        },
+        {
+          "id": "izlivanje-1-nokta-dodatak-uz-korekciju-noktiju-20",
+          "name": "Izlivanje 1 nokta - dodatak uz korekciju noktiju",
+          "duration_minutes": 20,
+          "price_rsd": 100
+        },
+        {
+          "id": "korekcija-izlivanja-noktiju-s-duzina-120",
+          "name": "Korekcija izlivanja noktiju - S dužina",
+          "duration_minutes": 120,
+          "price_rsd": 2800
+        },
+        {
+          "id": "korekcija-izlivanja-noktiju-m-duzina-120",
+          "name": "Korekcija izlivanja noktiju - M dužina",
+          "duration_minutes": 120,
+          "price_rsd": 2800
+        },
+        {
+          "id": "korekcija-izlivanja-noktiju-l-duzina-120",
+          "name": "Korekcija izlivanja noktiju - L dužina",
+          "duration_minutes": 120,
+          "price_rsd": 2800
+        },
+        {
+          "id": "korekcija-izlivanja-noktiju-xl-duzina-120",
+          "name": "Korekcija izlivanja noktiju - XL dužina",
+          "duration_minutes": 120,
+          "price_rsd": 3000
+        },
+        {
+          "id": "korekcija-tudeg-rada-dodatak-uz-uslugu-15",
+          "name": "Korekcija tuđeg rada - dodatak uz uslugu",
+          "duration_minutes": 15,
+          "price_rsd": 500
+        },
+        {
+          "id": "skidanje-materijala-na-korekciji-15",
+          "name": "Skidanje materijala - na korekciji",
+          "duration_minutes": 15,
+          "price_rsd": 500
+        },
+        {
+          "id": "skidanje-materijala-van-korekcije-30",
+          "name": "Skidanje materijala - van korekcije",
+          "duration_minutes": 30,
+          "price_rsd": 800
+        },
+        {
+          "id": "french-dodatak-uz-uslugu-15",
+          "name": "French - dodatak uz uslugu",
+          "duration_minutes": 15,
+          "price_rsd": 200
+        },
+        {
+          "id": "crtanje-dodatak-uz-uslugu-20",
+          "name": "Crtanje - dodatak uz uslugu",
+          "duration_minutes": 20,
+          "price_rsd": 200
+        },
+        {
+          "id": "charms-dodatak-uz-uslugu-15",
+          "name": "Charms - dodatak uz uslugu",
+          "duration_minutes": 15,
+          "price_rsd": 100
+        },
+        {
+          "id": "stikeri-dodatak-uz-uslugu-15",
+          "name": "Stikeri - dodatak uz uslugu",
+          "duration_minutes": 15,
+          "price_rsd": 50
+        }
+      ]
+    },
+    {
+      "id": "obrve-i-trepavice",
+      "name": "Obrve I Trepavice",
+      "services": [
+        {
+          "id": "svilene-trepavice-1-na-1-120",
+          "name": "Svilene trepavice - 1 na 1",
+          "duration_minutes": 120,
+          "price_rsd": 3200
+        },
+        {
+          "id": "svilene-trepavice-korekcija-1-na-1-do-4-nedelje-90",
+          "name": "Svilene trepavice - korekcija 1 na 1 (do 4 nedelje)",
+          "duration_minutes": 90,
+          "price_rsd": 2700
+        },
+        {
+          "id": "svilene-trepavice-korekcija-mix-tehnika-do-4-nedelje-90",
+          "name": "Svilene trepavice - korekcija mix tehnika (do 4 nedelje)",
+          "duration_minutes": 90,
+          "price_rsd": 3000
+        },
+        {
+          "id": "svilene-trepavice-mix-tehnika-nov-set-120",
+          "name": "Svilene trepavice - Mix tehnika (nov set)",
+          "duration_minutes": 120,
+          "price_rsd": 3500
+        },
+        {
+          "id": "korejski-combo-lash-lif-brow-lift-laminacija-obrva-i-trepavica-sa-farbanjem-60",
+          "name": "Korejski Combo-lash lif+brow lift -laminacija obrva i trepavica sa farbanjem",
+          "duration_minutes": 60,
+          "price_rsd": 5000
+        },
+        {
+          "id": "korejski-lash-lift-farbanje-trepavica-botox-60",
+          "name": "Korejski lash lift + farbanje trepavica + botox",
+          "duration_minutes": 60,
+          "price_rsd": 3000
+        },
+        {
+          "id": "brow-lift-farbanje-obrva-45",
+          "name": "Brow lift + farbanje obrva",
+          "duration_minutes": 45,
+          "price_rsd": 2200
+        },
+        {
+          "id": "farbanje-cupanje-obrva-30",
+          "name": "Farbanje + čupanje obrva",
+          "duration_minutes": 30,
+          "price_rsd": 1200
+        }
+      ]
+    },
+    {
+      "id": "profesionalno-sminkanje",
+      "name": "Profesionalno Šminkanje",
+      "services": [
+        {
+          "id": "profesionalno-sminkanje-90",
+          "name": "Profesionalno šminkanje",
+          "duration_minutes": 90,
+          "price_rsd": 5800
+        }
+      ]
+    }
+  ]
+}

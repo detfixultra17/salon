@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#102f2b"/>
+      <stop offset=".48" stop-color="#0a211f"/>
+      <stop offset="1" stop-color="#12332e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".2" cy=".2" r=".9">
+      <stop stop-color="#28574b" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#0d2b27" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hexagons" width="48" height="56" patternUnits="userSpaceOnUse">
+      <path d="M12 1 24 8v14l-12 7L0 22V8zm24 28 12 7v14l-12 7-12-7V36z" fill="none" stroke="#143b35" stroke-opacity=".42" stroke-width=".7"/>
+    </pattern>
+    <pattern id="sparkles" width="118" height="104" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="12" r="1.15" fill="#e5c792" fill-opacity=".72"/>
+      <circle cx="42" cy="38" r=".8" fill="#fff" fill-opacity=".58"/>
+      <circle cx="86" cy="15" r="1" fill="#e5c792" fill-opacity=".62"/>
+      <circle cx="105" cy="71" r=".8" fill="#fff" fill-opacity=".52"/>
+      <circle cx="59" cy="90" r="1.1" fill="#e5c792" fill-opacity=".58"/>
+    </pattern>
+    <filter id="soften" x="-.1" y="-.1" width="1.2" height="1.2">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="2" seed="12"/>
+      <feColorMatrix values="0 0 0 0 .45 0 0 0 0 .49 0 0 0 0 .43 0 0 0 .11 0"/>
+    </filter>
+  </defs>
+  <rect width="1440" height="900" fill="url(#stone)"/>
+  <rect width="1440" height="900" fill="url(#glow)"/>
+  <path d="M-80 250C150 165 195 335 405 250s215-174 430-96 245 157 470 58 194-95 310-54" fill="none" stroke="#020e0c" stroke-opacity=".72" stroke-width="92" filter="url(#soften)"/>
+  <path d="M-80 250C150 165 195 335 405 250s215-174 430-96 245 157 470 58 194-95 310-54" fill="none" stroke="#c59348" stroke-opacity=".34" stroke-width="1.4"/>
+  <path d="M-70 258C154 176 205 342 411 258s211-166 423-91 249 151 468 55 194-93 310-52" fill="none" stroke="#e5c792" stroke-opacity=".56" stroke-width=".7"/>
+  <path d="M-90 665c218-74 276 94 470 18s228-167 438-91 245 160 460 69 227-110 350-70" fill="none" stroke="#020e0c" stroke-opacity=".6" stroke-width="68" filter="url(#soften)"/>
+  <path d="M-90 665c218-74 276 94 470 18s228-167 438-91 245 160 460 69 227-110 350-70" fill="none" stroke="#c59348" stroke-opacity=".26" stroke-width="1.2"/>
+  <path d="M-90 659c218-74 276 94 470 18s228-167 438-91 245 160 460 69 227-110 350-70" fill="none" stroke="#e5c792" stroke-opacity=".42" stroke-width=".65"/>
+  <path d="M820-90c-77 136 32 189-26 311s-144 149-79 285 103 166 32 300-67 138-40 220" fill="none" stroke="#c59348" stroke-opacity=".18" stroke-width="1"/>
+  <rect width="1440" height="900" fill="url(#hexagons)"/>
+  <rect width="1440" height="900" fill="url(#sparkles)"/>
+  <rect width="1440" height="900" filter="url(#grain)" opacity=".34"/>
+</svg>
