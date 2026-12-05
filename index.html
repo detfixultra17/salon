@@ -126,63 +126,10 @@
         <div class="booking-copy">
           <p class="eyebrow" data-i18n="bookingEyebrow">04 / ZAKAZIVANJE</p>
           <h2 data-i18n="bookingTitle">Zakažite svoj <span>termin.</span></h2>
-          <p data-i18n="bookingIntro">Izaberite uslugu, datum i slobodan sat.</p>
+          <p data-i18n="bookingIntro">Zakažite svoj termin direktno putem SrediMe aplikacije.</p>
         </div>
         <div class="booking-panel">
-          <form class="booking-form" id="booking-form">
-            <ol class="booking-progress" aria-label="Koraci zakazivanja" data-i18n-aria-label="bookingSteps">
-              <li class="is-current" data-step-indicator="1" data-i18n="stepService">USLUGA</li>
-              <li data-step-indicator="2" data-i18n="stepTime">DATUM I VREME</li>
-              <li data-step-indicator="3" data-i18n="stepDetails">PODACI</li>
-            </ol>
-            <section class="booking-step is-active" data-step="1">
-              <h3 data-i18n="selectOffer">Izaberite uslugu ili ponudu</h3>
-              <label>
-                <span data-i18n="serviceLabel">Usluga</span>
-                <select id="booking-service" name="service">
-                  <option value="">Učitavanje cenovnika…</option>
-                </select>
-              </label>
-              <p class="booking-service-meta" id="booking-service-meta" aria-live="polite"></p>
-              <button class="button button-lime booking-next" type="button" data-next="2" data-i18n="continue">NASTAVI</button>
-            </section>
-            <section class="booking-step" data-step="2" hidden>
-              <h3 data-i18n="chooseDateTime">Odaberite datum i sat</h3>
-              <label>
-                <span data-i18n="dateLabel">Datum</span>
-                <input type="date" name="date" id="booking-date">
-              </label>
-              <div class="booking-time-picker">
-                <span class="booking-field-label" data-i18n="timeLabel">Slobodan sat</span>
-                <div class="booking-time-options" id="booking-time-options" role="group" aria-label="Slobodni termini" data-i18n-aria-label="availableTimes"></div>
-                <input type="hidden" name="time" id="booking-time">
-              </div>
-              <p class="booking-time-note" data-i18n="availabilityNote">Termini se prikazuju prema raspoloživosti salona.</p>
-              <div class="booking-step-actions">
-                <button class="button button-outline" type="button" data-back="1" data-i18n="back">NAZAD</button>
-                <button class="button button-lime booking-next" type="button" data-next="3" data-i18n="continue">NASTAVI</button>
-              </div>
-            </section>
-            <section class="booking-step" data-step="3" hidden>
-              <h3 data-i18n="yourDetails">Vaši podaci</h3>
-              <div class="booking-field-row">
-                <label><span data-i18n="nameLabel">Ime i prezime</span><input type="text" name="name" autocomplete="name" maxlength="100" required></label>
-                <label><span data-i18n="phoneLabel">Telefon</span><input type="tel" name="phone" autocomplete="tel" maxlength="30" required></label>
-              </div>
-              <label><span data-i18n="emailLabel">Email</span><input type="email" name="email" autocomplete="email" maxlength="254" required></label>
-              <label><span data-i18n="noteLabel">Napomena (opciono)</span><textarea name="note" rows="3" maxlength="500"></textarea></label>
-              <label class="booking-consent">
-                <input type="checkbox" name="consent" required>
-                <span data-i18n="consent">Saglasna/saglasan sam da salon koristi ove podatke za odgovor na zahtev.</span>
-              </label>
-              <div class="booking-step-actions">
-                <button class="button button-outline" type="button" data-back="2" data-i18n="back">NAZAD</button>
-                <button class="button button-lime booking-submit" id="booking-submit" type="submit" data-i18n="sendRequest">POŠALJITE ZAHTEV</button>
-              </div>
-            </section>
-            <label class="booking-trap" aria-hidden="true">Website<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
-            <p class="booking-status" id="booking-status" role="status" aria-live="polite"></p>
-          </form>
+          <a class="booking-online-button" href="https://l.instagram.com/?u=https%3A%2F%2Fwww.sredime.rs%2Fwidget%2Fguapa-beauty-concept%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac1rTuUaQhaRV29Y8v7Wb71MK3c2t-0RpnneoW_N9kfhqVctQ8_-HaJpxP2tA_aem_iob6J7iYw-HSYCB5YWz7_w&amp;e=AUAQmtNg3qTF8xGpPVAm9Ur-tfl_NCvgjjNUNkF0oiXBmOxgbMaqu6b2klPTbmVYIr5XxsPBJ61OdZFshYLqnNmm_uuSe2qNoTl91gryCSTmn7Dc3_fyQWkjVbGF4FIYFl_hvV6C8pec" target="_blank" rel="noopener noreferrer" data-i18n="bookOnline">ZAKAŽI ONLINE</a>
           <div class="booking-call-alternative">
             <span data-i18n="orCall">ILI POZOVITE SALON</span>
           </div>

@@ -54,12 +54,14 @@ function getBelgradeDate() {
   return `${dateValues.year}-${dateValues.month}-${dateValues.day}`;
 }
 
-bookingDate.min = getBelgradeDate();
-bookingDate.max = (() => {
-  const maxDate = new Date(`${bookingDate.min}T12:00:00Z`);
-  maxDate.setUTCDate(maxDate.getUTCDate() + 21);
-  return maxDate.toISOString().slice(0, 10);
-})();
+if (bookingForm) {
+  bookingDate.min = getBelgradeDate();
+  bookingDate.max = (() => {
+    const maxDate = new Date(`${bookingDate.min}T12:00:00Z`);
+    maxDate.setUTCDate(maxDate.getUTCDate() + 21);
+    return maxDate.toISOString().slice(0, 10);
+  })();
+}
 
 function showBookingStep(stepNumber) {
   for (const step of bookingSteps) {
@@ -205,25 +207,35 @@ async function loadCatalog() {
 
   const catalog = await response.json();
   catalogGroups = catalog.groups;
-  bookingService.replaceChildren(new Option(bookingText("selectService"), ""));
+  if (bookingService) {
+    bookingService.replaceChildren(new Option(bookingText("selectService"), ""));
+  }
   catalogList.replaceChildren();
   for (const group of catalog.groups) {
-    const optionGroup = document.createElement("optgroup");
-    optionGroup.label = window.GUAPA_I18N?.category(group) || group.name;
     for (const service of group.services) {
-      addServiceOption(optionGroup, service);
+      catalogById.set(service.id, service);
     }
-    bookingService.append(optionGroup);
+    if (bookingService) {
+      const optionGroup = document.createElement("optgroup");
+      optionGroup.label = window.GUAPA_I18N?.category(group) || group.name;
+      for (const service of group.services) {
+        addServiceOption(optionGroup, service);
+      }
+      bookingService.append(optionGroup);
+    }
     addCatalogGroup(group);
   }
-  const savedServiceId = sessionStorage.getItem("guapa-selected-service");
-  if (savedServiceId && catalogById.has(savedServiceId)) {
-    bookingService.value = savedServiceId;
-    sessionStorage.removeItem("guapa-selected-service");
-    bookingService.dispatchEvent(new Event("change", { bubbles: true }));
+  if (bookingService) {
+    const savedServiceId = sessionStorage.getItem("guapa-selected-service");
+    if (savedServiceId && catalogById.has(savedServiceId)) {
+      bookingService.value = savedServiceId;
+      sessionStorage.removeItem("guapa-selected-service");
+      bookingService.dispatchEvent(new Event("change", { bubbles: true }));
+    }
   }
 }
 
+if (bookingForm) {
 bookingService.addEventListener("change", () => {
   const service = catalogById.get(bookingService.value);
   bookingMeta.textContent = service
@@ -356,20 +368,24 @@ bookingForm.addEventListener("submit", async (event) => {
   }
 });
 
-showBookingStep(1);
-bookingSubmit.disabled = !isBookingBackendConfigured();
-if (!isBookingBackendConfigured()) {
-  bookingStatus.textContent = bookingText("calendarNotConnected");
+  showBookingStep(1);
+  bookingSubmit.disabled = !isBookingBackendConfigured();
+  if (!isBookingBackendConfigured()) {
+    bookingStatus.textContent = bookingText("calendarNotConnected");
+  }
 }
 
 loadCatalog().catch((error) => {
-  bookingService.replaceChildren(new Option(bookingText("catalogUnavailable"), ""));
-  bookingSubmit.disabled = true;
+  if (bookingService) {
+    bookingService.replaceChildren(new Option(bookingText("catalogUnavailable"), ""));
+  }
+  if (bookingSubmit) bookingSubmit.disabled = true;
   catalogList.textContent = error.message;
-  bookingStatus.textContent = bookingText("callSalon");
+  if (bookingStatus) bookingStatus.textContent = bookingText("callSalon");
 });
 
 window.addEventListener("guapa:select-service", (event) => {
+  if (!bookingService) return;
   const serviceId = event.detail;
   if (!catalogById.has(serviceId)) return;
   sessionStorage.removeItem("guapa-selected-service");
@@ -378,9 +394,9 @@ window.addEventListener("guapa:select-service", (event) => {
 });
 
 window.addEventListener("guapa:language-change", () => {
-  bookingStatus.textContent = "";
+  if (bookingStatus) bookingStatus.textContent = "";
   for (const [serviceId, service] of catalogById) {
-    const option = bookingService.querySelector(`option[value="${CSS.escape(serviceId)}"]`);
+    const option = bookingService?.querySelector(`option[value="${CSS.escape(serviceId)}"]`);
     const name = catalogList.querySelector(`[data-service-name="${CSS.escape(serviceId)}"]`);
     if (option) {
       option.textContent = `${displayServiceName(service)} — ${formatPrice(service.price_rsd)} · ${service.duration_minutes} ${bookingText("minutes")}`;
@@ -389,22 +405,22 @@ window.addEventListener("guapa:language-change", () => {
   }
   for (const [index, group] of catalogGroups.entries()) {
     const categoryName = window.GUAPA_I18N.category(group);
-    const optionGroup = bookingService.querySelectorAll("optgroup")[index];
+    const optionGroup = bookingService?.querySelectorAll("optgroup")[index];
     const summary = catalogList.querySelectorAll(".catalog-category-title")[index];
     if (optionGroup) optionGroup.label = categoryName;
     if (summary) summary.textContent = categoryName;
   }
-  const service = catalogById.get(bookingService.value);
+  const service = bookingService ? catalogById.get(bookingService.value) : null;
   if (service) {
     bookingMeta.textContent = `${formatPrice(service.price_rsd)} · ${service.duration_minutes} ${bookingText("minutes")}`;
   }
-  if (!bookingSteps[1].hidden && bookingDate.value && service) {
+  if (bookingForm && !bookingSteps[1].hidden && bookingDate.value && service) {
     updateTimeOptions();
   }
 });
 
 window.setInterval(() => {
-  if (bookingDate.value && bookingService.value && !bookingSteps[1].hidden) {
+  if (bookingForm && bookingDate.value && bookingService.value && !bookingSteps[1].hidden) {
     updateTimeOptions();
   }
 }, 30000);

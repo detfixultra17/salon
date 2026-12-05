@@ -202,6 +202,7 @@ button {
 .primary-nav a:focus-visible,
 .topline a:focus-visible,
 .button:focus-visible,
+.booking-online-button:focus-visible,
 .booking-call-button:focus-visible,
 .service-row:focus-visible,
 .portfolio-item:focus-visible,
@@ -1128,6 +1129,27 @@ h2 > span {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: .12em;
+}
+
+.booking-online-button {
+  min-height: 72px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--black);
+  background: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-align: center;
+  transition: color .2s, background .2s, outline-color .2s;
+}
+
+.booking-online-button:hover {
+  color: var(--black);
+  background: transparent;
+  outline: 1px solid var(--gold);
 }
 
 .booking-call-alternative::before,
