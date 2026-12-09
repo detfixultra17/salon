@@ -764,7 +764,7 @@ h2 > span {
 
 .portfolio-grid {
   display: grid;
-  grid-template-columns: 1.1fr 1fr 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 5px;
   overflow: hidden;
 }
@@ -800,20 +800,16 @@ h2 > span {
   filter: saturate(1);
 }
 
-.portfolio-hair img {
-  object-position: center 28%;
+.portfolio-makeup img {
+  object-position: center 38%;
 }
 
 .portfolio-nails img {
-  object-position: center 40%;
+  object-position: center 45%;
 }
 
-.portfolio-lashes img {
-  object-position: center 44%;
-}
-
-.portfolio-nails-detail img {
-  object-position: center 37%;
+.portfolio-mens-hair img {
+  object-position: center 35%;
 }
 
 .portfolio-caption {
@@ -1570,7 +1566,7 @@ h2 > span {
   }
 
   .portfolio-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .portfolio-item {
@@ -1585,6 +1581,10 @@ h2 > span {
 @media (max-width: 640px) {
   html {
     scroll-padding-top: 85px;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
   }
 
   .topline {

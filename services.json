@@ -6,39 +6,24 @@
       "name": "Top Tretmani",
       "services": [
         {
-          "id": "feniranje-na-ravno-kosa-srednje-duzine-30",
-          "name": "Feniranje na ravno - kosa srednje dužine",
-          "duration_minutes": 30,
-          "price_rsd": 1000,
-          "featured": true
-        },
-        {
-          "id": "feniranje-na-talase-duga-kosa-45",
-          "name": "Feniranje na talase - duga kosa",
-          "duration_minutes": 45,
-          "price_rsd": 1400,
-          "featured": true
-        },
-        {
-          "id": "zensko-sisanje-botox-tretman-feniranje-na-ravno-sve-duzine-kose-90",
-          "name": "Žensko šišanje + BOTOX tretman + feniranje na ravno - sve dužine kose",
-          "duration_minutes": 90,
-          "price_rsd": 4500,
-          "old_price_rsd": 5000,
-          "featured": true
-        },
-        {
-          "id": "botox-tretman-feniranje-na-ravno-kosa-do-ramena-duga-kosa-60",
-          "name": "Botox tretman + feniranje na ravno - kosa do ramena/duga kosa",
+          "id": "svecana-frizura-punda-duga-kosa-60",
+          "name": "Svečana frizura - punđa duga kosa",
           "duration_minutes": 60,
           "price_rsd": 3500,
           "featured": true
         },
         {
-          "id": "farbanje-izrastka-preliv-cele-duzine-feniranje-na-ravno-srednja-duzina-kose-90",
-          "name": "Farbanje izrastka + preliv cele dužine + feniranje na ravno - srednja dužina kose",
-          "duration_minutes": 90,
-          "price_rsd": 5500,
+          "id": "korejski-combo-lash-lif-brow-lift-laminacija-obrva-i-trepavica-sa-farbanjem-60",
+          "name": "Korejski Combo - lash lift + brow lift - laminacija obrva i trepavica sa farbanjem",
+          "duration_minutes": 60,
+          "price_rsd": 5000,
+          "featured": true
+        },
+        {
+          "id": "feniranje-na-talase-ekstra-duga-kosa-45",
+          "name": "Feniranje na talase - ekstra duga kosa",
+          "duration_minutes": 45,
+          "price_rsd": 1600,
           "featured": true
         }
       ]

@@ -33,9 +33,11 @@ const translations = {
     workTitle: "Radovi <span>salona.</span>",
     instagramLink: "INSTAGRAM",
     workHair: "KOSA",
-    workNails: "MANIKIR",
+    workNails: "NOKTI",
     workLashes: "TREPAVICE",
     workNailArt: "NAIL ART",
+    workMakeup: "ŠMINKANJE",
+    workMensHair: "MUŠKO ŠIŠANJE",
     salonWork: "Radovi salona",
     bookingEyebrow: "04 / ZAKAZIVANJE",
     bookingTitle: "Zakažite svoj <span>termin.</span>",
@@ -146,9 +148,11 @@ const translations = {
     workTitle: "Salon <span>work.</span>",
     instagramLink: "INSTAGRAM",
     workHair: "HAIR",
-    workNails: "MANICURE",
+    workNails: "NAILS",
     workLashes: "LASHES",
     workNailArt: "NAIL ART",
+    workMakeup: "MAKEUP",
+    workMensHair: "MEN'S HAIR",
     salonWork: "Salon work",
     bookingEyebrow: "04 / BOOKING",
     bookingTitle: "Book your <span>appointment.</span>",
@@ -228,6 +232,12 @@ const translations = {
 };
 
 const offerTranslations = {
+  "svecana-frizura-punda-duga-kosa-60": "Elegant updo - long hair",
+  "korejski-combo-lash-lif-brow-lift-laminacija-obrva-i-trepavica-sa-farbanjem-60": "Korean lash lift + brow lift + tint",
+  "feniranje-na-talase-ekstra-duga-kosa-45": "Waves blow-dry - extra-long hair",
+  "profesionalno-sminkanje-90": "Professional makeup",
+  "gel-lak-rubber-baza-ruke-90": "Gel polish / rubber base - hands",
+  "musko-sisanje-fade-pranje-kose-30": "Men's fade haircut + hair wash",
   "feniranje-na-ravno-kosa-srednje-duzine-30": "Straight blow-dry — medium hair",
   "feniranje-na-talase-duga-kosa-45": "Waves blow-dry — long hair",
   "zensko-sisanje-botox-tretman-feniranje-na-ravno-sve-duzine-kose-90": "Women's haircut and wavy blow-dry",
@@ -236,12 +246,48 @@ const offerTranslations = {
 };
 
 const offerTranslationsSr = {
+  "svecana-frizura-punda-duga-kosa-60": "Svečana frizura - punđa duga kosa",
+  "korejski-combo-lash-lif-brow-lift-laminacija-obrva-i-trepavica-sa-farbanjem-60": "Korejski lash lift + brow lift",
+  "feniranje-na-talase-ekstra-duga-kosa-45": "Feniranje na talase - ekstra duga kosa",
+  "profesionalno-sminkanje-90": "Profesionalno šminkanje",
+  "gel-lak-rubber-baza-ruke-90": "Gel lak / rubber baza - ruke",
+  "musko-sisanje-fade-pranje-kose-30": "Muško šišanje - fade + pranje kose",
   "zensko-sisanje-botox-tretman-feniranje-na-ravno-sve-duzine-kose-90": "Žensko šišanje + feniranje na talase",
   "botox-tretman-feniranje-na-ravno-kosa-do-ramena-duga-kosa-60": "BOTOX tretman + feniranje na talase",
   "farbanje-izrastka-preliv-cele-duzine-feniranje-na-ravno-srednja-duzina-kose-90": "Bordo farbanje + feniranje"
 };
 
 const offerImages = {
+  "svecana-frizura-punda-duga-kosa-60": {
+    src: "images/offer-updo-new.png",
+    altSr: "Svečana punđa frizura iz salona Guapa",
+    altEn: "Elegant updo hairstyle at Guapa salon"
+  },
+  "korejski-combo-lash-lif-brow-lift-laminacija-obrva-i-trepavica-sa-farbanjem-60": {
+    src: "images/offer-lash-new.png",
+    altSr: "Lash lift i laminacija obrva i trepavica",
+    altEn: "Lash lift and brow and lash lamination"
+  },
+  "feniranje-na-talase-ekstra-duga-kosa-45": {
+    src: "images/offer-waves-new.png",
+    altSr: "Duga talasasta frizura iz salona Guapa",
+    altEn: "Long wavy hairstyle at Guapa salon"
+  },
+  "profesionalno-sminkanje-90": {
+    src: "images/guapa-makeup-new.png",
+    altSr: "Profesionalno šminkanje iz salona Guapa",
+    altEn: "Professional makeup at Guapa salon"
+  },
+  "gel-lak-rubber-baza-ruke-90": {
+    src: "images/guapa-nails-new.png",
+    altSr: "Gel lak i manikir iz salona Guapa",
+    altEn: "Gel polish and manicure at Guapa salon"
+  },
+  "musko-sisanje-fade-pranje-kose-30": {
+    src: "images/guapa-mens-hair-new.png",
+    altSr: "Muško šišanje fade u salonu Guapa",
+    altEn: "Men's fade haircut at Guapa salon"
+  },
   "feniranje-na-ravno-kosa-srednje-duzine-30": {
     src: "images/guapa-hair.jpg",
     altSr: "Ravno fenirana kosa srednje dužine",
@@ -466,7 +512,20 @@ function renderOffer() {
   document.querySelector("#offer-name").textContent = currentLanguage === "en"
     ? offerTranslations[offer.id] || offer.name
     : offerTranslationsSr[offer.id] || offer.name;
-  document.querySelector("#offer-category").textContent = t("offerCategory");
+  const offerCategoryKey = offer.id === "profesionalno-sminkanje-90"
+    ? "categoryMakeup"
+    : offer.id.includes("svecana")
+      ? "categoryUpdos"
+    : offer.id.includes("lash") || offer.id.includes("brow")
+      ? "categoryBrowsLashes"
+    : offer.id.includes("talase")
+      ? "categoryBlowDry"
+    : offer.id.includes("gel-lak") || offer.id.includes("manikir")
+      ? "categoryManicure"
+      : offer.id.includes("musko")
+        ? "categoryMenHaircut"
+        : "offerCategory";
+  document.querySelector("#offer-category").textContent = t(offerCategoryKey);
   document.querySelector("#offer-badge").textContent = offer.old_price_rsd
     ? t("discountBadge")
     : t("featuredBadge");
@@ -531,11 +590,11 @@ function startOfferRotation() {
 }
 
 async function loadOffers() {
-  const response = await fetch("services.json");
+  const response = await fetch("services.json?v=4");
   if (!response.ok) throw new Error(t("offersUnavailable"));
   const catalog = await response.json();
   const group = catalog.groups.find(({ id }) => id === "top-tretmani");
-  if (!group || group.services.length !== 5) throw new Error(t("offersUnavailable"));
+  if (!group || !group.services.length) throw new Error(t("offersUnavailable"));
   featuredOffers = group.services;
   createOfferDots(featuredOffers.length);
   renderOffer();
