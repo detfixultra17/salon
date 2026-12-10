@@ -6,47 +6,6 @@
       "name": "Top Tretmani",
       "services": [
         {
-          "id": "svecana-frizura-punda-duga-kosa-60",
-          "name": "Svečana frizura - punđa duga kosa",
-          "duration_minutes": 60,
-          "price_rsd": 3500,
-          "featured": true
-        },
-        {
-          "id": "korejski-combo-lash-lif-brow-lift-laminacija-obrva-i-trepavica-sa-farbanjem-60",
-          "name": "Korejski Combo - lash lift + brow lift - laminacija obrva i trepavica sa farbanjem",
-          "duration_minutes": 60,
-          "price_rsd": 5000,
-          "featured": true
-        },
-        {
-          "id": "feniranje-na-talase-ekstra-duga-kosa-45",
-          "name": "Feniranje na talase - ekstra duga kosa",
-          "duration_minutes": 45,
-          "price_rsd": 1600,
-          "featured": true
-        }
-      ]
-    },
-    {
-      "id": "izdvajamo",
-      "name": "Izdvajamo",
-      "services": [
-        {
-          "id": "decije-kikice-u-boji-30",
-          "name": "Dečije kikice - u boji",
-          "duration_minutes": 30,
-          "price_rsd": 2200,
-          "featured": true
-        },
-        {
-          "id": "korean-combo-lash-lift-brow-lift-laminacija-obrva-i-trepavica-sa-farbanjem-90",
-          "name": "Korean Combo- lash lift + brow lift -laminacija obrva i trepavica sa farbanjem",
-          "duration_minutes": 90,
-          "price_rsd": 5000,
-          "featured": true
-        },
-        {
           "id": "l-oreal-professionel-absolut-molecular-tretman-feniranje-srednja-duzina-kose-60",
           "name": "L'oreal Professionel Absolut Molecular tretman + feniranje srednja dužina kose",
           "duration_minutes": 60,
@@ -54,10 +13,24 @@
           "featured": true
         },
         {
+          "id": "korejski-combo-lash-lif-brow-lift-laminacija-obrva-i-trepavica-sa-farbanjem-60",
+          "name": "Korejski Combo - lash lift + brow lift - laminacija obrva i trepavica sa farbanjem",
+          "duration_minutes": 60,
+          "price_rsd": 4500,
+          "featured": true
+        },
+        {
           "id": "musko-sisanje-fade-sredivanje-brade-pranje-kose-30",
           "name": "Muško šišanje fade + sređivanje brade + pranje kose",
           "duration_minutes": 30,
           "price_rsd": 2000,
+          "featured": true
+        },
+        {
+          "id": "svecana-frizura-punda-duga-kosa-60",
+          "name": "Svečana frizura - punđa duga kosa",
+          "duration_minutes": 60,
+          "price_rsd": 3500,
           "featured": true
         }
       ]
@@ -71,6 +44,18 @@
           "name": "Kaaral K-Respect tretman uz feniranje",
           "duration_minutes": 10,
           "price_rsd": 500
+        },
+        {
+          "id": "feniranje-na-ravno-kosa-srednje-duzine-30",
+          "name": "Feniranje na ravno - kosa srednje dužine",
+          "duration_minutes": 30,
+          "price_rsd": 1000
+        },
+        {
+          "id": "feniranje-na-talase-duga-kosa-45",
+          "name": "Feniranje na talase - duga kosa",
+          "duration_minutes": 45,
+          "price_rsd": 1400
         },
         {
           "id": "feniranje-na-ravno-ekstra-duga-kosa-30",
@@ -760,7 +745,7 @@
           "id": "korejski-combo-lash-lif-brow-lift-laminacija-obrva-i-trepavica-sa-farbanjem-60",
           "name": "Korejski Combo-lash lif+brow lift -laminacija obrva i trepavica sa farbanjem",
           "duration_minutes": 60,
-          "price_rsd": 5000
+          "price_rsd": 4500
         },
         {
           "id": "korejski-lash-lift-farbanje-trepavica-botox-60",

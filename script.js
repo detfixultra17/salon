@@ -97,7 +97,6 @@ const translations = {
     callSalon: "Pozovite salon za zakazivanje.",
     requestSubject: "Zahtev za termin — Guapa Beauty Concept",
     categoryTop: "Top tretmani",
-    categoryHighlights: "Izdvajamo",
     categoryBlowDry: "Feniranje",
     categoryHaircut: "Šišanje",
     categoryColor: "Farbanje",
@@ -212,7 +211,6 @@ const translations = {
     callSalon: "Please call the salon to book.",
     requestSubject: "Appointment request — Guapa Beauty Concept",
     categoryTop: "Featured treatments",
-    categoryHighlights: "Highlights",
     categoryBlowDry: "Blow-dry",
     categoryHaircut: "Haircuts",
     categoryColor: "Hair color",
@@ -233,7 +231,9 @@ const translations = {
 
 const offerTranslations = {
   "svecana-frizura-punda-duga-kosa-60": "Elegant updo - long hair",
-  "korejski-combo-lash-lif-brow-lift-laminacija-obrva-i-trepavica-sa-farbanjem-60": "Korean lash lift + brow lift + tint",
+  "korejski-combo-lash-lif-brow-lift-laminacija-obrva-i-trepavica-sa-farbanjem-60": "Korean Combo - lash lift + brow lift + brow and lash lamination with tint",
+  "l-oreal-professionel-absolut-molecular-tretman-feniranje-srednja-duzina-kose-60": "L'Oréal Professionnel Absolut Molecular treatment + blow-dry - medium hair",
+  "musko-sisanje-fade-sredivanje-brade-pranje-kose-30": "Men's fade haircut + beard trim + hair wash",
   "feniranje-na-talase-ekstra-duga-kosa-45": "Waves blow-dry - extra-long hair",
   "profesionalno-sminkanje-90": "Professional makeup",
   "gel-lak-rubber-baza-ruke-90": "Gel polish / rubber base - hands",
@@ -247,7 +247,7 @@ const offerTranslations = {
 
 const offerTranslationsSr = {
   "svecana-frizura-punda-duga-kosa-60": "Svečana frizura - punđa duga kosa",
-  "korejski-combo-lash-lif-brow-lift-laminacija-obrva-i-trepavica-sa-farbanjem-60": "Korejski lash lift + brow lift",
+  "korejski-combo-lash-lif-brow-lift-laminacija-obrva-i-trepavica-sa-farbanjem-60": "Korejski Combo - lash lift + brow lift",
   "feniranje-na-talase-ekstra-duga-kosa-45": "Feniranje na talase - ekstra duga kosa",
   "profesionalno-sminkanje-90": "Profesionalno šminkanje",
   "gel-lak-rubber-baza-ruke-90": "Gel lak / rubber baza - ruke",
@@ -288,6 +288,16 @@ const offerImages = {
     altSr: "Muško šišanje fade u salonu Guapa",
     altEn: "Men's fade haircut at Guapa salon"
   },
+  "musko-sisanje-fade-sredivanje-brade-pranje-kose-30": {
+    src: "images/guapa-mens-hair-new.png",
+    altSr: "Muško šišanje fade i sređena brada u salonu Guapa",
+    altEn: "Men's fade haircut and beard trim at Guapa salon"
+  },
+  "l-oreal-professionel-absolut-molecular-tretman-feniranje-srednja-duzina-kose-60": {
+    src: "images/offer-hair-treatment.jpg",
+    altSr: "Tretman za negu kose u salonu Guapa",
+    altEn: "Hair treatment at Guapa salon"
+  },
   "feniranje-na-ravno-kosa-srednje-duzine-30": {
     src: "images/guapa-hair.jpg",
     altSr: "Ravno fenirana kosa srednje dužine",
@@ -317,7 +327,6 @@ const offerImages = {
 
 const categoryTranslationKeys = {
   "top-tretmani": "categoryTop",
-  "izdvajamo": "categoryHighlights",
   "feniranje": "categoryBlowDry",
   "zensko-sisanje": "categoryHaircut",
   "nega-kose": "categoryHairTreatments",
